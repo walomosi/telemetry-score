@@ -1,5 +1,7 @@
 # Telemetry Score
 
+> **Get the build:** [`TelemetryScore-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **Stop guessing whether Windows is still phoning home. Get a 0-100 score for how noisy your machine actually is.**
 
 Most telemetry guides tell you to flip a few switches and call it a day. Telemetry Score measures what actually happens after: it combines registry switches, service states, scheduled tasks, and real traffic data into one number — so you can see if flipping switches actually changed anything.
